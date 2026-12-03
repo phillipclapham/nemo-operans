@@ -402,7 +402,7 @@
 <p>What it doesn&rsquo;t do, from its own README: the grounding check is lexical, contradiction isn&rsquo;t detected, staleness is &ldquo;a check on age, not on truth,&rdquo; and it&rsquo;s &ldquo;not a complete defense against every form of memory drift.&rdquo;</p>
 <p>The reason I keep pointing at it: you can check the mechanism without me. <code>pip install "anneal-memory==3.0.2"</code> (on Python 3.10 or newer, in a fresh environment, with a new store named by ANNEAL_MEMORY_DB), read the citation check (the 3.x line; 4.0 removed this check), and run the tests from <a href="https://github.com/phillipclapham/anneal-memory/tree/v3.0.2">the v3.0.2 source tag</a> (clone the repository, then <code>git checkout v3.0.2</code>). That tells you the checks do what they say. It doesn&rsquo;t tell you the memory a model writes into them is right. That&rsquo;s the residue again, and it&rsquo;s yours.</p>
 <hr />
-<h2>XI. Why Levain is what it is</h2>
+<h2>XI. Why Levain was built the way it was</h2>
 <p>anneal is the substrate. Levain was the layer that fired it, released under Apache 2.0 and then retired, and it depended on anneal, never the other way around. Everything in this section describes how it was built.</p>
 <p><strong>The name is the argument.</strong> A levain is a sourdough starter: you don&rsquo;t ship bread, you ship something alive that you feed. The README&rsquo;s version of the point: &ldquo;A grown cognitive-partnership methodology can&rsquo;t be shipped as a methodology. Hand someone the finished artifact and they get a fossil.&rdquo; It even tells you what you won&rsquo;t get: &ldquo;Run Levain and you will <em>not</em> end up with this operator&rsquo;s memory.&rdquo; That&rsquo;s Section III, packaged. Declaration doesn&rsquo;t accrue, so Levain shipped seeds, the method and the facts, and let the rest grow.</p>
 <p>March said you can&rsquo;t buy this, and it had the receipt: a memory product I built and launched in January that nobody wanted, because what makes partnership work is the relationship, and you can&rsquo;t ship a relationship in a SaaS product. I still believe that half. What I got wrong was thinking the shippable part was a folder of templates. The constitution shipped as code: the seed, the memory rules, the gate. The relationship still doesn&rsquo;t, and Levain was built around that fact instead of against it.</p>
@@ -517,7 +517,7 @@
 <li>Brevis (2026, July 6). AutoEng. blog.brevis.network.</li>
 <li>TechRadar Pro (2026): AWS spokesperson on the December 2025 Cost Explorer interruption, &ldquo;user error—specifically misconfigured access controls—not AI.&rdquo; techradar.com.</li>
 <li>Hacker News, item 49389408 (August 2026): a programmer on what coding agents changed about their job.</li>
-<li>anneal-memory: github.com/phillipclapham/anneal-memory · Levain: github.com/levainhq/levain</li>
+<li>anneal-memory: github.com/phillipclapham/anneal-memory · Levain (retired, archived): github.com/levainhq/levain</li>
 </ul>
 <p class="essay-byline"><em>Phill Clapham &amp; flow</em><br />
 <a href="https://nemooperans.com">nemooperans.com</a></p>
