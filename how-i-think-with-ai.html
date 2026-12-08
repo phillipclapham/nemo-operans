@@ -798,7 +798,7 @@ observed in the episodic store are written into continuity’s
 developing-knowledge section as 1x markers. Recurrence (2x) keeps them
 alive. As of April 2026, three independent observations (3x) graduate them to Proven
 status and earn FlowScript compression for token efficiency (§4.3).</p>
-<p>As of the 1.0.2 release (before 4.0), the library is an episodic log, a bounded always-loaded continuity file and an immune system that decides what may graduate, including into a crystallized pattern tier. Through 1.0.1 it also formed Hebbian links between co-cited episodes and carried an affect tag; 1.0.2 stopped forming links and ignores the affect tag, after measuring that recall never read the links. That immune system enforces citation-validated graduation (before 4.0): a pattern earns a level only by citing real episodes whose content grounds its explanation, and a failed citation drops it a level, unless carryforward holds it (a recently grounded pattern that has not risen past its earned level). Two architecturally distinct implementations — the flow system documented here and the anneal-memory library packaged separately (Clapham, 2026c) — converge on the same structural conclusion. The implementations are by the same author rather
+<p>As of the 1.0.2 release (before 4.0), the library is an episodic log, a bounded always-loaded continuity file and an immune system that decides what may graduate, including into a crystallized pattern tier. Through 1.0.1 it also formed Hebbian links between co-cited episodes and carried an affect tag; 1.0.2 stopped forming links and ignores the affect tag, after measuring that recall never read the links. That immune system enforces citation-validated graduation (before 4.0): a pattern earns a level only by citing real episodes whose content grounds its explanation, and a failed citation drops it a level, unless carryforward holds it (a recently grounded pattern that has not risen past its earned level). Two architecturally distinct implementations — the flow system documented here and the anneal-memory library packaged separately (Clapham, 2026c) — converge on the same structural conclusion (before 4.0). The implementations are by the same author rather
 than by independent research groups; same-author convergence is weaker
 evidence than cross-researcher replication. The signal it carries is
 that architectural divergence at design time, under different
@@ -812,7 +812,7 @@ prominently Anthropic’s enterprise memory layer (April 2026), which
 provides workspace-scoped, filesystem-mounted Markdown context with
 audit logging at the access boundary. The structural correspondence is
 to the continuity layer above (the slow, behavioral-instruction layer
-with persistence and retention controls). The citation-validated immune system, which gates what may graduate into long-term memory, was not present in commercial offerings as of April 2026 (the Hebbian and affect layers I describe here stopped working in 1.0.2: links are no longer formed and the affect input is ignored).</p>
+with persistence and retention controls). The citation-validated immune system, which gates what may graduate into long-term memory (before 4.0), was not present in commercial offerings as of April 2026 (the Hebbian and affect layers I describe here stopped working in 1.0.2: links are no longer formed and the affect input is ignored).</p>
 <p>The audit surface differs by layer as well. Workspace-scoped
 enterprise audit answers <em>who accessed which memory within which
 workspace</em> — an access-control question. The tamper-evident
@@ -1453,9 +1453,9 @@ required fields force precision at marker-write time, before context
 decays.</p>
 <p>The pattern-lifecycle layer uses FlowScript natively. A pattern
 observed once enters Developing Knowledge as 1x. Recurrence (2x) keeps
-it alive. A pattern moves up a level (1x, 2x, 3x and beyond) only when it cites real episodes whose content grounds its explanation, one rung per consolidation; its level records how often it has re-earned its place. The grounding check at graduation requires
+it alive. A pattern moves up a level (1x, 2x, 3x and beyond) only when it cites real episodes whose content grounds its explanation, one rung per consolidation; its level records how often it has re-earned its place (before 4.0). The grounding check at graduation requires
 resolvable episode-IDs from the episodic store as evidence, not
-impressionistic recollection.</p>
+impressionistic recollection (before 4.0).</p>
 <h3 id="wrap-protocol-as-consolidation-discipline">§4.4 Wrap protocol as
 consolidation discipline</h3>
 <p>The wrap protocol is the operational analogue of sleep-stage
@@ -1473,10 +1473,10 @@ and searchable; continuity patterns are opinionated and compressed.
 Writing the episode first is the structural defense against the “we
 talked about this, that’s evidence” failure mode (§1.B.2).</p>
 <p><em>Pattern grounding</em> (the immune-system layer) checks every
-pattern proposed for graduation against episodic evidence. A pattern moves up a level only when it cites real episodes whose content grounds its explanation, one rung per consolidation. The
+pattern proposed for graduation against episodic evidence (before 4.0). A pattern moves up a level only when it cites real episodes whose content grounds its explanation, one rung per consolidation (before 4.0). The
 grounding annotation is appended inline —
 <code>[evidence: &lt;episode-id&gt;, &lt;episode-id&gt;]</code> on the
-same line as the marker. Since June 2026 the memory library refuses the graduation at consolidation (§5.2).</p>
+same line as the marker. Since June 2026 the memory library refuses the graduation at consolidation (before 4.0) (§5.2).</p>
 <p><em>Wrap-stats</em> (the structural-invariant layer) generates a
 machine-checked block of facts that must appear in the wrap confirmation
 output. The block is generated by querying the episodic store and
