@@ -125,7 +125,7 @@
 
 <p>So the structural theory doesn't need revising to absorb Freehand. It predicts it. What gets cut was never doing the harness's job. What stays does: contact with the world, the memory that carries it forward, the boundaries around action.</p>
 
-<p>One place in that paper reads differently now. It leaned on the size of Claude Code's scaffolding, half a million lines, as evidence that the scaffolding is the product. A dated note on that section points here. The definition stands. The argument from size doesn't, at least not at the frontier.</p>
+<p>One argument in that paper doesn't hold up now. It leaned on the size of Claude Code's scaffolding, half a million lines, as evidence that the scaffolding is the product. A dated note on that section points here. The definition stands. The argument from size doesn't, at least not at the frontier.</p>
 
 <h2>III. It stopped paying</h2>
 
@@ -169,7 +169,7 @@
 
 <p>Freehand doesn't hand the model everything. The host keeps what the paper calls "the boundaries around them: permissions, sandboxing, and total budgets." The model decides how to work; the host decides what it can touch and spend.</p>
 
-<p>We landed on the same split from the other side. My rule for our system now is criteria in text, boundaries in code. When the study audited what our agents actually read over two weeks, the rules we'd written for rare, expensive failures, most of them naming the incident that produced them, had gone unopened. Twenty-seven files, not one opened. Two weeks can't show a twice-a-year failure, so that's no reason to delete them. It is a reason not to trust prose to stop one. Where a rule like that matters, I want it enforced by a hook at the moment of action, because a hook doesn't need to be read to work. Some of ours already are; turning the rest from prose into code is the work.</p>
+<p>We landed on the same split from the other side. My rule for our system now is criteria in text, boundaries in code. When the study audited what our agents actually read over two weeks, twenty-seven of the files nobody opened were rules we'd written for rare, expensive failures, most of them naming the incident that produced them. Two weeks can't show a twice-a-year failure, so that's no reason to delete them. It is a reason not to trust prose to stop one. Where a rule like that matters, I want it enforced by a hook at the moment of action, because a hook doesn't need to be read to work. Some of ours already are; turning the rest from prose into code is the work.</p>
 
 <p>In a thin harness, governance moves out of prose and into code, right to the point where the action happens.</p>
 
@@ -191,7 +191,7 @@
 
 <h2>VIII. Thin is a process, not a state</h2>
 
-<p>The audit gave us the clearest number we hold. Over two weeks and 2,253 sessions, we counted the recorded opens of each agent-facing file in our harness. 105 of 193 had none. Of 148 memory files, 101 had none; 82 of those had a one-line pointer in an index that sessions in our main repo load. Whether the pointer changed anything, we didn't measure.</p>
+<p>The audit gave us the clearest number we hold. Over two weeks and 2,253 sessions, we counted the recorded opens of each agent-facing file in our harness. 105 of 178 had none. Of 148 memory files, 101 had none; 82 of those had a one-line pointer in an index that sessions in our main repo load. Whether the pointer changed anything, we didn't measure.</p>
 
 <p>The most-opened text was text loaded at its event: the skill for capturing a session, in 652 sessions; the instructions for closing a session, 528; for committing, 459; for review, 423. Not riding every prompt. Pulled in when the moment came.</p>
 
