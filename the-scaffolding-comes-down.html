@@ -123,7 +123,7 @@
 
 <p>Read Freehand against that and something falls out. Prescription was never harness. A prompt that tells the model how to plan, when to check, which order to do things in, isn't a loop with reality. It's a second model, written by a human, standing in for the model's own reasoning. While the human's version reasons better than the model, the stand-in earns its place. Once the model reasons better, it's dead weight, and you pay for it on every call.</p>
 
-<p>So the structural theory doesn't need revising to absorb Freehand. It predicts it. What gets cut was never doing the harness's job. What stays does: contact with the world, the memory that carries it forward, the boundaries around action.</p>
+<p>So the structural theory doesn't need revising to absorb Freehand. The result is consistent with its §3.1 definition. What gets cut was never doing the harness's job. What stays does: contact with the world, the memory that carries it forward, the boundaries around action.</p>
 
 <p>One argument in that paper doesn't hold up now. It leaned on the size of Claude Code's scaffolding, half a million lines, as evidence that the scaffolding is the product. A dated note on that section points here. The definition stands. The argument from size doesn't, at least not at the frontier.</p>
 
@@ -145,7 +145,7 @@
 
 <p>The remaining Opus pair was a draft to a client, written in my name. I picked the full harness's draft, at $1.41 against $1.17. I didn't write down why, and the drafts don't explain it on their face.</p>
 
-<p>It's the one pair where the lean arm lost on my own pick, and an essay arguing for subtraction would read cleaner without it. I think it's the most useful result in the set. Writing in my name is the one kind of work where my voice is the criterion. Not correctness, not size, not elegance: whether it sounds like me, to someone who knows me. The thin carrier had one short line on my register, and both runs started from the same suggested wording. The full harness carried far more of me, by accident, in its always-on text of my rulings and history. My reading, and it's a reading, not a finding: on that task the criterion was my voice, one line of it wasn't enough, and the fat happened to hold more. I can't rule out that I simply preferred the substance of that draft.</p>
+<p>It's the one pair where the lean arm lost on my own pick, and an essay arguing for subtraction would read cleaner without it. I think it's the most useful result in the set. Writing in my name is the one kind of work where my voice is the criterion. Not correctness, not size, not elegance: whether it sounds like me, to someone who knows me. The thin carrier had one short line on my register, and both runs started from the same suggested wording. The full harness carried far more of me, by accident, in its always-on text of my rulings and history. It also pulled in, on demand, our writing rules for anything that goes out under my name, and its report says the draft follows them. The thin run had no skills at all. My reading, and it's a reading, not a finding: on that task the criterion was my voice, one line of it wasn't enough, and the full harness happened to hold more. This pair can't say whether the history or the writing rules did that, and I can't rule out that I simply preferred the substance of that draft.</p>
 
 <p>It's one pick, not a pattern; on Sonnet I rated a client draft a tie. But if the reading holds, it argues for what stays, not for prescription. Cut the method, keep the criteria, and on work done in my name the criteria include me.</p>
 
@@ -169,7 +169,7 @@
 
 <p>Freehand doesn't hand the model everything. The host keeps what the paper calls "the boundaries around them: permissions, sandboxing, and total budgets." The model decides how to work; the host decides what it can touch and spend.</p>
 
-<p>We landed on the same split from the other side. My rule for our system now is criteria in text, boundaries in code. When the study audited what our agents actually read over two weeks, twenty-seven of the files nobody opened were rules we'd written for rare, expensive failures, most of them naming the incident that produced them. Two weeks can't show a twice-a-year failure, so that's no reason to delete them. It is a reason not to trust prose to stop one. Where a rule like that matters, I want it enforced by a hook at the moment of action, because a hook doesn't need to be read to work. Some of ours already are; turning the rest from prose into code is the work.</p>
+<p>We landed on the same split from the other side. My rule for our system now is criteria in text, boundaries in code. When the study audited what our agents actually read over two weeks, twenty-seven of the files with no recorded open were rules we'd written for rare, expensive failures, most of them naming the incident that produced them. Two weeks can't show a twice-a-year failure, so that's no reason to delete them. It is a reason not to trust prose to stop one. Where a rule like that matters, I want it enforced by a hook at the moment of action, because a hook doesn't need to be read to work. Some of ours already are; turning the rest from prose into code is the work.</p>
 
 <p>In a thin harness, governance moves out of prose and into code, right to the point where the action happens.</p>
 
@@ -179,11 +179,11 @@
 
 <p><strong>Memory</strong>, slow and fast, as one element. Where identity accrues, feedback is stored, and the system learns past its training. It has the least outside evidence: Freehand tests no multi-day memory, and every benchmark it uses has a checkable end state. Whether thin holds over weeks of real work with memory is a hypothesis. It's the one our January data is for.</p>
 
-<p><strong>A thin carrier</strong>: the always-on seed. Criteria, boundaries, who the human is. In our main repo that meant going from 57,963 bytes of always-on text to a criteria file of about two kilobytes. The whole thin setup was measured as cheaper at the doer on Opus; the carrier change alone, on Sonnet, cost about the same. Long-horizon quality, open.</p>
+<p><strong>A thin carrier</strong>: the always-on seed. Criteria, boundaries, who the human is. In the study, in our main repo, that meant going from 57,963 bytes of always-on text to a criteria file of 1,946 bytes. That's the file we measured, not everything a session loads: a working session also gets its task brief and a memory index, and the session that coordinates the others still loads our whole memory file, under a different carrier. The whole thin setup was measured as cheaper at the doer on Opus; the carrier change alone, on Sonnet, cost about the same. Long-horizon quality, open.</p>
 
 <p><strong>Sensors</strong>, with the world as the reference store. Anything a tool can look up stays out of memory and the carrier. Our two big reference docs turned out to be search targets, not reading: in two weeks one was searched 159 times and opened 47, the other searched 72 times and opened 23. That folding is a hypothesis.</p>
 
-<p><strong>An execution loop with a meter</strong>: the tight loop from action back to memory, with the model able to see its own context, tokens and spend. Freehand's own summary is "give the model a shell, its own memory, and a meter—and let it decide everything else," and in its context experiments: "Armed with explicit resource feedback, the model decides whether, when, and how to curate its working memory." A small reminder of why the number should be visible: we projected the last four Opus pairs of our study at $35 to $50 API-equivalent, and they came in around $96. Whether a visible meter changes how our agents spend is a hypothesis; ours landed on December 10, and a session gets it when it starts on the updated code.</p>
+<p><strong>An execution loop with a meter</strong>: the tight loop from action back to memory, with the model able to see its own context, tokens and spend. Freehand's own summary is "give the model a shell, its own memory, and a meter—and let it decide everything else," and in its context experiments: "Armed with explicit resource feedback, the model decides whether, when, and how to curate its working memory." A small reminder of why the number should be visible: we projected the last four Opus pairs of our study at $35 to $50 API-equivalent, and they came in around $96. Whether a visible meter changes how our agents spend is a hypothesis; ours landed on December 10. It shows context size, estimated session cost and elapsed time, and a session that finishes in one turn without touching a tool never sees it.</p>
 
 <p><strong>Hooks at boundaries</strong>: invariants enforced at the act, not in text.</p>
 
@@ -191,11 +191,11 @@
 
 <h2>VIII. Thin is a process, not a state</h2>
 
-<p>The audit gave us the clearest number we hold. Over two weeks and 2,253 sessions, we counted the recorded opens of each agent-facing file in our harness. 105 of 178 had none. Of 148 memory files, 101 had none; 82 of those had a one-line pointer in an index that sessions in our main repo load. Whether the pointer changed anything, we didn't measure.</p>
+<p>The audit gave us the clearest number we hold. Over two weeks and 2,253 sessions, we counted recorded opens across the 178 agent-facing files we inventoried. 105 had none. None recorded isn't the same as never read: a read through git or a shell loop doesn't show up. Of 148 memory files, 101 had none; 82 of those had a one-line pointer in an index that sessions in our main repo load. Whether the pointer changed anything, we didn't measure.</p>
 
 <p>The most-opened text was text loaded at its event: the skill for capturing a session, in 652 sessions; the instructions for closing a session, 528; for committing, 459; for review, 423. Not riding every prompt. Pulled in when the moment came.</p>
 
-<p>Every one of the unopened files was added for a reason. That's how a harness gets fat: one sensible addition at a time, and nothing that takes anything back out. So, as a hypothesis: every harness grows back. Without a pruning loop that runs on its own schedule, thin decays into fat. Subtraction has to be a component of the harness, not a one-time diet. A weekly prune-by-use review starts in mid-December: it lists files with no recorded open in the window, and I decide what comes out. Our evidence that harnesses grow back is one harness that did and one we retired.</p>
+<p>Every one of those files was added for a reason. That's how a harness gets fat: one sensible addition at a time, and nothing that takes anything back out. So, as a hypothesis: every harness grows back. Without a pruning loop that runs on its own schedule, thin decays into fat. Subtraction has to be a component of the harness, not a one-time diet. A weekly prune-by-use review starts in mid-December: it lists files with no recorded open in the window, and I decide what comes out. Our evidence that harnesses grow back is one harness that did and one we retired.</p>
 
 <h2>IX. Recipes down the ladder</h2>
 
@@ -209,7 +209,7 @@
 
 <p>The line in Freehand I keep coming back to is the generous one: "These presets are not mistakes. They encode hard-won lessons about models that could not yet plan over long horizons, build their own tools, or keep their context in order, and for such models they help."</p>
 
-<p>Levain is the lived version of that sentence. Every rule it fired was a lesson, and most of the rare-failure rules the audit found unopened still name the failure that produced them. The hooks we still run are what's left of those lessons once the lesson was learned well enough to enforce in code instead of repeating in prose. You can only cut what you've learned you don't need, and you only learn that by building it first.</p>
+<p>Levain is the lived version of that sentence. Every rule it fired was a lesson, and most of the rare-failure rules with no recorded open still name the failure that produced them. The hooks we still run are what's left of those lessons once the lesson was learned well enough to enforce in code instead of repeating in prose. You can only cut what you've learned you don't need, and you only learn that by building it first.</p>
 
 <p>So this isn't a victory lap over the people who built the big harnesses, us included. The scaffolding comes down because the arch is set, and the scaffolding is how the arch got built.</p>
 
@@ -217,9 +217,9 @@
 
 <h2>XI. What comes next</h2>
 
-<p>Since the study, agent sessions launched on the thin carrier have been doing our real work. That's the long-horizon experiment Freehand didn't run, and the addendum counts those runs.</p>
+<p>Since the study, agent sessions launched on the thin carrier have been doing our real work. That's the long-horizon experiment Freehand didn't run. Not every session since has been thin, though, and the addendum has to keep the two apart.</p>
 
-<p>In January 2027 we'll publish an addendum here with four weeks of data. First, how the thin runs held up against the two weeks before them: my answers on the work, how often it had to be reopened, and corrections told apart from agreement where we can. Then the same split by tier, as far as a correction can be matched to the model that did the work. Then what the weekly prune review proposed, what came out, and whether any of it had to come back. And last, what spend did once the meter was visible, with the cause called open if the data can't separate it from a different mix of work. If thin doesn't hold over weeks, the addendum will say so.</p>
+<p>In January 2027 we'll publish an addendum here with four weeks of data. First, how the system as a whole held up against the two weeks before the study: my answers on the work, how often it had to be reopened, and corrections told apart from agreement where we can. We'll only credit or blame the thin runs for an outcome we can match to a session that launched thin. Then the same split by tier, as far as a correction can be matched to the model that did the work. Then what the weekly prune review proposed, what came out, and whether any of it had to come back. And last, what spend did across the system once the meter was visible, with the cause called open if the data can't separate it from a different mix of work. If thin doesn't hold over weeks, the addendum will say so.</p>
 
 <p>What I'd bet on today: build the harness as thin as you can, every element justifying its energy against one job, giving the model what it needs to cross from its isolation into the world. Keep the loop with reality, the memory, the boundaries and the human's criteria, and keep the human above the loop, not inside it. Put the criteria in text and the boundaries in code. And build the loop that takes things back out, because the fat comes back.</p>
 
