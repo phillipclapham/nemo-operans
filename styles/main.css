@@ -442,6 +442,7 @@ main {
   max-width: var(--container-reading);
   margin: 0 auto;
   padding: 0 var(--space-6) var(--space-16);
+  overflow-wrap: break-word;
 }
 
 .essay-content p {
