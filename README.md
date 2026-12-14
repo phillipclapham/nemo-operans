@@ -10,7 +10,7 @@ Latin for "Nobody Operating." Flow state, Third Mind, constraint-based creation�
 
 ## Stack
 
-Vanilla HTML/CSS/JS · Cloudflare Pages · Plausible analytics
+Vanilla HTML/CSS/JS · Cloudflare Pages
 
 ## Design
 
