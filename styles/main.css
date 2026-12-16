@@ -540,6 +540,53 @@ main {
   margin: var(--space-12) 0;
 }
 
+/* Poem page: every line keeps its break (a <br /> after each), a line too long for a
+   phone wraps with a hanging indent, and blank lines in the poem's text become space:
+   data-blank="N" is N blank lines' height. */
+.poem {
+  --blank: calc(var(--text-lg) * var(--line-loose));
+}
+
+.poem p,
+.poem h2 {
+  margin: 0;
+}
+
+.poem .line {
+  display: inline-block;
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+}
+
+.poem .poem-title {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  letter-spacing: 0.04em;
+  white-space: pre-wrap;
+  color: var(--text-primary);
+}
+
+.poem [data-blank="1"] { margin-top: var(--blank); }
+.poem [data-blank="2"] { margin-top: calc(2 * var(--blank)); }
+.poem [data-blank="4"] { margin-top: calc(4 * var(--blank)); }
+.poem [data-blank="10"] { margin-top: calc(10 * var(--blank)); }
+.poem > section:first-child > h2 { margin-top: 0; }
+
+.poem .poem-note {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+}
+
+.poem-about {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-10);
+}
+
+.poem-about h2 {
+  font-size: var(--text-xl);
+  margin-top: 0;
+}
+
 /* Essay Navigation */
 .essay-nav {
   max-width: var(--container-reading);
