@@ -2,7 +2,7 @@
  * Theme Toggle - Nemo Operans
  *
  * Dark mode is DEFAULT. Light mode is the override.
- * Saves preference to localStorage. Respects system preference as secondary.
+ * Saves preference to localStorage.
  */
 
 (function() {
