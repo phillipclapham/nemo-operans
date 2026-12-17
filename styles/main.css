@@ -379,8 +379,18 @@ main {
 [data-theme="light"] .featured-label,
 [data-theme="light"] .topic-chip[aria-pressed="true"],
 [data-theme="light"] .topic-chip[aria-pressed="true"] .topic-count,
-[data-theme="light"] .essay-card[data-noted] .essay-card-meta::after {
+[data-theme="light"] .essay-card[data-noted] .essay-card-meta::after,
+[data-theme="light"] .essay-card-tag,
+[data-theme="light"] .essay-header a,
+[data-theme="light"] .essay-content a,
+[data-theme="light"] .about-content :not(h3) > a {
   color: #7A5F24;
+}
+
+[data-theme="light"] .essay-header a:hover,
+[data-theme="light"] .essay-content a:hover,
+[data-theme="light"] .about-content :not(h3) > a:hover {
+  color: var(--text-primary);
 }
 
 [data-theme="light"] .topic-chip[aria-pressed="true"],
