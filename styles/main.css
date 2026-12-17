@@ -406,6 +406,10 @@ main {
   outline-color: #7A5F24;
 }
 
+[data-theme="light"] .theme-toggle:focus {
+  outline-color: #7A5F24;
+}
+
 @media (max-width: 480px) {
   .featured-card {
     padding: var(--space-6);
