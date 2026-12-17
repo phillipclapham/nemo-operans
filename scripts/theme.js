@@ -47,8 +47,12 @@
     const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
 
     setTheme(newTheme);
-    localStorage.setItem(STORAGE_KEY, newTheme);
     updateIcon();
+    try {
+      localStorage.setItem(STORAGE_KEY, newTheme);
+    } catch (e) {
+      // Storage blocked: the theme still changes, for this page only.
+    }
   }
 
   // Initialize on DOM ready
