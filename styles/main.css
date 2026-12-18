@@ -387,10 +387,10 @@ main {
   color: #7A5F24;
 }
 
-/* The darker gold is close in lightness to the gray and near-black prose around it: an underline marks the link. */
-[data-theme="light"] .essay-header a,
-[data-theme="light"] .essay-content a,
-[data-theme="light"] .about-content :not(h3) > a {
+/* Gold against the text around it is under 3:1 in dark mode and on light meta and About text, and light hover turns it the prose colour: an underline marks the link in both themes. */
+.essay-header a,
+.essay-content a,
+.about-content :not(h3) > a {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
